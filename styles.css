@@ -1,5 +1,5 @@
 /* ============================================================================
-   BIZCOM LEGAL — "Counsel" design system
+   LEXORA LEGAL — "Counsel" design system
    Editorial authority · light-mode only · sans-only · brand red accent
    Layers: 1 tokens · 2 base · 3 primitives · 4 components · 5 pages · 6 responsive
    Maps 1:1 to a React + Vite build (CSS classes ≈ component names).
@@ -1008,7 +1008,7 @@ main { animation:--pagein .45s .05s var(--ease) both; }
 .is-ready .vhero__actions   { animation:--fadeInUp .7s var(--ease-out-expo) .7s both; }
 .is-ready .vhero__media     { animation:--fadeInUp .9s var(--ease-out-expo) .9s both; }
 
-/* also for bizcom-legal-home.html hero */
+/* also for lexora-legal-home.html hero */
 .hero .eyebrow,
 .hero__title,
 .hero__bullets,

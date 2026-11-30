@@ -64,7 +64,7 @@ For responsive web exports, treat these as a modern breakpoint system for one ad
 
 ## Entry points
 - `about.html`
-- `bizcom-legal-home.html`
+- `lexora-legal-home.html`
 - `contact.html`
 - `index.html`
 - `privacy.html`

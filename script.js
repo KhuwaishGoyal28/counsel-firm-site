@@ -1,5 +1,5 @@
 /* ============================================================================
-   BIZCOM LEGAL — interaction layer (vanilla, no deps)
+   LEXORA LEGAL — interaction layer (vanilla, no deps)
    Mirrors what a React build would do in useEffect hooks.
    ========================================================================== */
 (function () {

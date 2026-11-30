@@ -21,7 +21,7 @@
       "assets/testimonial-8.png",
       "assets/testimonial-9.png",
       "assets/wills-estates.png",
-      "bizcom-legal-home.html",
+      "lexora-legal-home.html",
       "contact.html",
       "index.html",
       "privacy.html",
@@ -32,7 +32,7 @@
     ],
     "html": [
       "about.html",
-      "bizcom-legal-home.html",
+      "lexora-legal-home.html",
       "contact.html",
       "index.html",
       "privacy.html",
@@ -71,7 +71,7 @@
       "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
     },
     {
-      "file": "bizcom-legal-home.html",
+      "file": "lexora-legal-home.html",
       "role": "screen",
       "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
     },
